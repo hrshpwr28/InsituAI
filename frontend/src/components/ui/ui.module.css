@@ -1,0 +1,18 @@
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 40px; border: 1px solid transparent; border-radius: var(--radius-sm); padding: 0 15px; color: var(--text); font-weight: 600; transition: 160ms ease; }
+.button:hover:not(:disabled) { transform: translateY(-1px); }
+.button:disabled { cursor: not-allowed; opacity: .6; }
+.primary { background: var(--cyan); color: #06232a; box-shadow: 0 5px 22px rgb(6 182 212 / 18%); }
+.primary:hover:not(:disabled) { background: var(--cyan-bright); }
+.secondary { background: transparent; border-color: var(--border-bright); }
+.secondary:hover:not(:disabled) { border-color: var(--cyan); background: var(--cyan-soft); }
+.danger { background: #b91c1c; color: #fff; }
+.status { display: inline-flex; align-items: center; gap: 6px; font-size: .88rem; color: var(--text-muted); }
+.uploaded svg { color: var(--text-faint); fill: var(--text-faint); }
+.processing svg { color: var(--cyan); animation: spin 1.2s linear infinite; }
+.ready svg { color: var(--emerald); }
+.failed svg { color: var(--danger); }
+.backdrop { position: fixed; z-index: 10; inset: 0; display: grid; place-items: center; padding: 20px; background: rgb(0 0 0 / 60%); backdrop-filter: blur(5px); }
+.dialog { position: relative; width: min(420px, 100%); padding: 28px; border: 1px solid var(--border-bright); border-radius: var(--radius-lg); background: var(--surface); color: var(--text); box-shadow: 0 24px 70px rgb(0 0 0 / 25%); }
+.dialog h2 { margin: 14px 0 8px; font-size: 1.25rem; }.dialog p { margin: 0; color: var(--text-muted); line-height: 1.55; }.dialog strong { color: var(--text); }.dangerIcon { display: grid; width: 40px; height: 40px; place-items: center; border-radius: 50%; color: var(--danger); background: rgb(248 113 113 / 13%); }.close { position: absolute; top: 13px; right: 13px; display: grid; place-items: center; border: 0; color: var(--text-muted); background: transparent; }.dialogActions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 25px; }
+.dialogError { margin-top: 14px; padding: 10px 12px; border-radius: var(--radius-sm); color: var(--danger); background: rgb(248 113 113 / 10%); font-size: 0.85rem; border: 1px dashed rgb(248 113 113 / 25%); line-height: 1.4; }
+@keyframes spin { to { transform: rotate(360deg); } }

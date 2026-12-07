@@ -1,0 +1,110 @@
+.dropzone {
+  display: grid;
+  min-height: 196px;
+  place-content: center;
+  justify-items: center;
+  gap: 7px;
+  border: 1px dashed rgb(6 182 212 / 70%);
+  border-radius: var(--radius-lg);
+  color: var(--cyan);
+  background: linear-gradient(135deg, rgb(6 182 212 / 7%), transparent 50%);
+  transition: 180ms ease;
+  cursor: pointer;
+}
+
+.dropzone:hover,
+.dragging {
+  transform: translateY(-1px);
+  border-style: solid;
+  background: rgb(6 182 212 / 11%);
+  box-shadow: var(--shadow-glow);
+}
+
+.dropzone h2 {
+  margin: 5px 0 0;
+  color: var(--text);
+  font-size: 1.08rem;
+  font-weight: 500;
+}
+
+.dropzone h2 .browse {
+  color: var(--cyan-bright);
+  text-decoration: underline;
+}
+
+.dropzone p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: .9rem;
+}
+
+.uploadList {
+  margin-top: 18px;
+  padding: 17px 22px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.uploadList h3 {
+  margin: 0 0 13px;
+  color: var(--text);
+  font-size: .95rem;
+}
+
+.uploadItem {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 13px;
+  padding: 9px 0;
+  color: var(--cyan);
+}
+
+.uploadItem + .uploadItem {
+  border-top: 1px solid var(--border);
+}
+
+.uploadMeta {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.uploadMeta strong {
+  overflow: hidden;
+  color: var(--text);
+  font-size: .9rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.progressTrack {
+  height: 6px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: var(--surface-raised);
+  border: 1px solid var(--border);
+}
+
+.progressTrack span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--cyan);
+  transition: width 180ms ease;
+}
+
+.uploadItem small {
+  color: var(--text-muted);
+}
+
+.error {
+  color: var(--danger);
+  font-size: .82rem;
+}
+
+.failed {
+  color: var(--danger);
+}

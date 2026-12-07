@@ -1,0 +1,52 @@
+insitu:
+    application:
+        name: InSitu AI Backend
+    ai:
+        service-url: ${INSITU_AI_SERVICE_URL:http://localhost:8000}
+    documents:
+        upload-directory: storage/uploads
+        max-upload-size: 10MB
+        allowed-content-types:
+            - application/pdf
+            - text/plain
+            - text/markdown
+            - application/vnd.openxmlformats-officedocument.wordprocessingml.document
+            - image/png
+            - image/jpeg
+            - image/webp
+            - image/tiff
+            - image/bmp
+        allowed-extensions:
+            - pdf
+            - txt
+            - md
+            - docx
+            - png
+            - jpg
+            - jpeg
+            - webp
+            - tiff
+            - tif
+            - bmp
+
+spring:
+    application:
+        name: backend
+    servlet:
+        multipart:
+            max-file-size: ${insitu.documents.max-upload-size}
+            max-request-size: ${insitu.documents.max-upload-size}
+
+management:
+    endpoints:
+        web:
+            exposure:
+                include: health,info
+    endpoint:
+        health:
+            probes:
+                enabled: true
+
+logging:
+    level:
+        com.insitu.backend: INFO

@@ -1,0 +1,140 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #f4f4f5;
+  background: #09090b;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --bg: #09090b;
+  --surface: #101116;
+  --surface-raised: #16171d;
+  --surface-subtle: #0d0e12;
+  --border: #292b35;
+  --border-bright: #3a3e4d;
+  --text: #f4f4f5;
+  --text-muted: #a1a1aa;
+  --text-faint: #71717a;
+  --cyan: #06b6d4;
+  --cyan-bright: #22d3ee;
+  --cyan-soft: rgb(6 182 212 / 14%);
+  --emerald: #10b981;
+  --danger: #f87171;
+  --warning: #fbbf24;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --shadow-glow: 0 0 28px rgb(6 182 212 / 11%);
+
+  --dropdown-bg: #0f1015;
+  --user-msg-bg: #1e293b;
+  --assistant-msg-bg: #111318;
+  --table-bg: rgb(13 14 18 / 80%);
+  --sidebar-bg-start: #0b0c10;
+  --sidebar-bg-end: #09090b;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  color: #1f2937;
+  background: #f9fafb;
+  --bg: #f9fafb;
+  --surface: #ffffff;
+  --surface-raised: #f3f4f6;
+  --surface-subtle: #f3f4f6;
+  --border: #e5e7eb;
+  --border-bright: #d1d5db;
+  --text: #1f2937;
+  --text-muted: #4b5563;
+  --text-faint: #9ca3af;
+  --cyan: #0891b2;
+  --cyan-bright: #06b6d4;
+  --cyan-soft: rgb(8 145 178 / 10%);
+  --emerald: #10b981;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+  --shadow-glow: 0 4px 20px rgb(8 145 178 / 8%);
+
+  --dropdown-bg: #ffffff;
+  --user-msg-bg: #e5e7eb;
+  --assistant-msg-bg: #f3f4f6;
+  --table-bg: #ffffff;
+  --sidebar-bg-start: #f3f4f6;
+  --sidebar-bg-end: #f9fafb;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--bg); }
+
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; }
+
+a { color: inherit; text-decoration: none; }
+
+::selection { background: rgb(6 182 212 / 35%); }
+
+/* Global custom neon scrollbars — auto-hide when idle */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 4px;
+  transition: background 400ms ease, box-shadow 400ms ease;
+}
+
+/* Show neon glow when the scrollable container is being scrolled */
+*:hover::-webkit-scrollbar-thumb,
+*:active::-webkit-scrollbar-thumb {
+  background: var(--cyan);
+  box-shadow: 0 0 8px var(--cyan);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cyan-bright) !important;
+  box-shadow: 0 0 12px var(--cyan-bright) !important;
+}
+
+/* Firefox — thin, hidden by default */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+
+*:hover {
+  scrollbar-color: var(--cyan) transparent;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+

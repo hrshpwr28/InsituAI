@@ -1,0 +1,13 @@
+.git
+.agents
+.codex
+.venv
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+**/target
+**/dist
+storage
+clg
+.env*
+*.log

@@ -1,0 +1,87 @@
+# ==========================================
+# IDEs, Editors & Agent Temp Files
+# ==========================================
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+*.sw?
+*~
+.agents/
+.codex/
+
+# ==========================================
+# OS Files
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Environment & Secrets
+# ==========================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ==========================================
+# Logs
+# ==========================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# Python (ai/)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.Python
+
+# ==========================================
+# Java / Maven (backend/)
+# ==========================================
+target/
+*.class
+hs_err_pid*
+
+# ==========================================
+# Node / React / Vite (frontend/)
+# ==========================================
+node_modules/
+dist/
+dist-ssr/
+.vite/
+
+# ==========================================
+# Local RAG Storage & Databases
+# ==========================================
+storage/
+*.db
+*.sqlite
+*.sqlite3
+
+# ==========================================
+# College Report & Documentation (clg/)
+# ==========================================
+clg/
